@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fit Sweets — 216 Healthy Dessert Recipes</title>
+<meta name="description" content="216 healthy dessert recipes with simple ingredients and nutrition info for every recipe. Instant digital download.">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap');
+  :root{
+    --berry:#b8285a; --berry-dark:#8f1d45; --pink:#ff7fa8; --blush:#ffe9f0;
+    --cream:#fff8fa; --cocoa:#2b1a1f; --muted:#6f5a60; --line:#f0d6df; --white:#fff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Manrope',system-ui,sans-serif;background:var(--cream);color:var(--cocoa);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.display{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.12}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  .section{padding:64px 0}
+  .section-title{font-size:clamp(26px,4.6vw,36px);text-align:center;max-width:24ch;margin:0 auto 12px}
+  .section-sub{text-align:center;color:var(--muted);max-width:54ch;margin:0 auto 38px}
+
+  /* hero */
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding:56px 0 40px}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--berry);background:var(--blush);padding:7px 14px;border-radius:99px;margin-bottom:18px}
+  .hero h1{font-size:clamp(34px,6vw,54px);margin-bottom:16px}
+  .hero h1 em{color:var(--berry);font-style:italic}
+  .lead{font-size:18px;color:var(--muted);max-width:46ch;margin-bottom:26px}
+  .cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--berry);color:#fff;font-weight:800;font-size:17px;padding:17px 30px;border-radius:12px;text-decoration:none;box-shadow:0 12px 26px -10px rgba(184,40,90,.6);transition:transform .15s,background .15s}
+  .cta:hover{background:var(--berry-dark);transform:translateY(-1px)}
+  .cta small{display:block;font-weight:600;font-size:12px;opacity:.85}
+  .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:14px;color:var(--muted);font-weight:600}
+  .facts span:before{content:"✓ ";color:var(--berry);font-weight:800}
+  .cover-wrap{position:relative;justify-self:center;max-width:340px;width:100%}
+  .cover-wrap img{border-radius:10px;box-shadow:0 34px 60px -28px rgba(43,26,31,.55);transform:rotate(1.6deg)}
+
+  /* stats band */
+  .band{background:var(--berry);color:#fff}
+  .band .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:26px 20px;text-align:center}
+  .band b{display:block;font-family:'Fraunces',serif;font-size:30px}
+  .band span{font-size:13px;opacity:.9}
+
+  /* modules */
+  .mod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .mod{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+  .mod .n{font-family:'Fraunces',serif;color:var(--pink);font-size:30px;margin-bottom:4px}
+  .mod h3{font-size:19px;margin-bottom:6px}
+  .mod p{font-size:14px;color:var(--muted)}
+  .mod .c{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;color:var(--berry);background:var(--blush);padding:4px 10px;border-radius:99px}
+
+  /* sample */
+  .sample{background:#fff;border:1px solid var(--line);border-radius:20px;max-width:680px;margin:0 auto;padding:30px;box-shadow:0 26px 50px -34px rgba(43,26,31,.4)}
+  .sample h3{font-size:26px;margin-bottom:14px}
+  .infobar{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-align:center;margin-bottom:10px}
+  .infobar div{padding:8px 4px;font-size:14px;font-weight:700}
+  .infobar div small{display:block;font-size:11px;color:var(--berry);background:var(--blush);margin:-8px -4px 6px;padding:5px 0;text-transform:uppercase;letter-spacing:.05em}
+  .macros{display:flex;justify-content:space-around;font-size:13px;color:var(--muted);margin-bottom:18px}
+  .macros b{display:block;color:var(--cocoa);font-size:15px}
+  .sample h4{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--berry);margin:14px 0 6px}
+  .sample ul,.sample ol{padding-left:20px;font-size:15px}
+  .sample li{margin-bottom:3px}
+  .tip{margin-top:14px;font-size:14px;color:var(--berry);font-weight:600}
+
+  /* pricing */
+  .price-box{max-width:480px;margin:0 auto;background:#fff;border:2px solid var(--berry);border-radius:22px;padding:34px;text-align:center;box-shadow:0 30px 60px -34px rgba(43,26,31,.4)}
+  .price-box .was{color:#a08d93;text-decoration:line-through;font-size:16px;min-height:0}
+  .price-box .now{font-family:'Fraunces',serif;font-size:58px;color:var(--berry);line-height:1.1;margin:2px 0 4px}
+  .price-box .note{font-size:13px;color:var(--muted);margin-bottom:6px}
+  ul.includes{list-style:none;text-align:left;margin:20px 0}
+  ul.includes li{display:flex;gap:10px;padding:7px 0;font-size:15px;border-bottom:1px dashed var(--line)}
+  ul.includes li:before{content:"✓";color:var(--berry);font-weight:800}
+  .price-box .cta{width:100%}
+  .addon{margin-top:18px;background:var(--blush);border-radius:14px;padding:14px 16px;font-size:14px;text-align:left}
+  .addon b{color:var(--berry-dark)}
+  .secure{font-size:13px;color:var(--muted);margin-top:14px}
+
+  /* faq */
+  .faq{max-width:700px;margin:0 auto}
+  details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:700;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";float:right;color:var(--berry);font-weight:800}
+  details[open] summary:after{content:"–"}
+  details p{margin-top:10px;color:var(--muted);font-size:15px}
+
+  footer{text-align:center;padding:36px 20px 60px;color:#9a8890;font-size:13px}
+  footer p{max-width:70ch;margin:0 auto 8px}
+
+  /* sticky mobile cta */
+  .sticky{display:none}
+  @media(max-width:860px){
+    .hero{grid-template-columns:1fr;padding-top:34px;text-align:left}
+    .cover-wrap{order:-1;max-width:240px}
+    .mod-grid{grid-template-columns:1fr 1fr}
+    .band .wrap{grid-template-columns:1fr 1fr;gap:18px}
+    .section{padding:48px 0}
+    .sticky{display:block;position:fixed;left:0;right:0;bottom:0;background:rgba(255,248,250,.96);backdrop-filter:blur(6px);border-top:1px solid var(--line);padding:10px 16px;z-index:20}
+    .sticky .cta{width:100%;padding:14px}
+    body{padding-bottom:78px}
+  }
+  @media(max-width:520px){ .mod-grid{grid-template-columns:1fr} .sample{padding:22px} .infobar div{font-size:13px} .infobar div small{font-size:9px;letter-spacing:.02em} }
+</style>
+
+<script>
+  /* =====================  EDIT THESE BEFORE PUBLISHING  ===================== */
+  var CONFIG = {
+    CHECKOUT_URL: "",          // paste your Hotmart checkout link (with coupon) here
+    PIXEL_ID: "",              // paste your Meta Pixel ID here; leave empty to disable tracking
+    CURRENCY: "USD",
+    PRICE: "7.99",             // main product price (placeholder — set your real price)
+    COMPARE_AT_PRICE: "",      // optional "was" price; leave empty unless you really sold at it
+    BUMP_PRICE: "3.99"         // Salty Fit add-on shown at checkout (placeholder — set your real price)
+  };
+  /* ========================================================================= */
+
+  /* Meta Pixel base code — only loads when PIXEL_ID is set */
+  if (CONFIG.PIXEL_ID) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', CONFIG.PIXEL_ID);
+    fbq('track', 'PageView');
+  }
+  function track(evt, data){ try{ if(window.fbq) fbq('track', evt, data||{}); }catch(e){} }
+</script>
+</head>
+<body>
+
+<header class="wrap hero">
+  <div>
+    <span class="eyebrow">Instant digital download · PDF</span>
+    <h1>216 healthy desserts you can <em>actually</em> enjoy</h1>
+    <p class="lead">Brownies, truffles, frozen treats, no-bake bites, pies and cheesecakes — made with simple ingredients, with nutrition info and clear steps for every recipe.</p>
+    <a href="#pricing" class="cta js-cta">Get the recipe book <small>Instant access after checkout</small></a>
+    <div class="facts">
+      <span>216 recipes</span><span>Calories &amp; macros per serving</span><span>7-day refund policy</span>
+    </div>
+  </div>
+  <div class="cover-wrap">
+    <img src="FitSweets_Cover.png" alt="Fit Sweets recipe book cover" width="340" height="481">
+  </div>
+</header>
+
+<div class="band">
+  <div class="wrap">
+    <div><b>216</b><span>dessert recipes</span></div>
+    <div><b>6</b><span>categories</span></div>
+    <div><b>100%</b><span>with nutrition info</span></div>
+    <div><b>PDF</b><span>print or read on phone</span></div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title">What's inside the book</h2>
+    <p class="section-sub">Pick a category and jump straight to what you're craving today. You don't have to read in order.</p>
+    <div class="mod-grid">
+      <div class="mod"><div class="n">02</div><h3>Brownies &amp; Cakes</h3><p>Fudgy brownies, mug cakes, loaf cakes and muffins.</p><span class="c">40 recipes</span></div>
+      <div class="mod"><div class="n">03</div><h3>Bars &amp; Truffles</h3><p>Protein bars, energy bites and chocolate truffles.</p><span class="c">39 recipes</span></div>
+      <div class="mod"><div class="n">04</div><h3>Frozen Desserts</h3><p>Popsicles, nice cream, sorbets, puddings and bark.</p><span class="c">40 recipes</span></div>
+      <div class="mod"><div class="n">05</div><h3>Quick No-Bake Sweets</h3><p>Fast treats that need no oven and little time.</p><span class="c">40 recipes</span></div>
+      <div class="mod"><div class="n">06</div><h3>Pies &amp; Cheesecakes</h3><p>Tarts, pies, cobblers and cheesecake cups.</p><span class="c">38 recipes</span></div>
+      <div class="mod"><div class="n">07</div><h3>Specials</h3><p>Holiday treats plus gluten-free, dairy-free, vegan, nut-free and sugar-free options.</p><span class="c">19 recipes</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:#fff">
+  <div class="wrap">
+    <h2 class="section-title">See exactly how every recipe looks</h2>
+    <p class="section-sub">This is a real recipe from the book — same layout for all 216.</p>
+    <div class="sample">
+      <h3>Classic Cocoa Brownie</h3>
+      <div class="infobar">
+        <div><small>Time</small>20 min</div><div><small>Servings</small>8</div><div><small>Difficulty</small>Easy</div><div><small>Kcal/serving</small>96</div>
+      </div>
+      <div class="macros"><div>Protein<b>4g</b></div><div>Carbs<b>9g</b></div><div>Fat<b>5g</b></div></div>
+      <h4>Ingredients</h4>
+      <ul>
+        <li>1 ripe mashed banana</li><li>2 eggs</li><li>3 tbsp unsweetened cocoa powder</li>
+        <li>3 tbsp natural peanut butter</li><li>1 tsp baking powder</li><li>Sweetener to taste</li>
+      </ul>
+      <h4>Method</h4>
+      <ol>
+        <li>Mix the mashed banana with the eggs until smooth.</li>
+        <li>Add the cocoa powder and peanut butter, stirring well.</li>
+        <li>Fold in the baking powder gently.</li>
+        <li>Pour into a small greased pan and bake at 350°F for 15 minutes.</li>
+        <li>Let cool before slicing into 8 pieces.</li>
+      </ol>
+      <p class="tip">Tip: Swap the peanut butter for cashew butter for a milder flavor.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="wrap">
+    <h2 class="section-title">Get the complete recipe book</h2>
+    <p class="section-sub">One payment, instant download, yours to keep and print.</p>
+    <div class="price-box">
+      <div class="was" id="was"></div>
+      <div class="now"><span id="cur">$</span><span id="price">4.79</span></div>
+      <div class="note">One-time payment · no subscription</div>
+      <ul class="includes">
+        <li>Fit Sweets — 216 healthy dessert recipes</li>
+        <li>Calories and macros for every recipe</li>
+        <li>6 categories, easy to navigate</li>
+        <li>Instant access in your members area</li>
+        <li>7-day refund policy</li>
+      </ul>
+      <a href="#" class="cta js-cta" id="buy">Get instant access</a>
+      <div class="addon"><b>Optional add-on at checkout:</b> <i>Salty Fit</i> — 119 savory fit recipes (baked bites, quick snacks, appetizers, low-carb) for <b id="bump">$2.39</b>.</div>
+      <div class="secure">🔒 Secure checkout processed by Hotmart</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:#fff">
+  <div class="wrap">
+    <h2 class="section-title">Questions</h2>
+    <p class="section-sub">&nbsp;</p>
+    <div class="faq">
+      <details><summary>How do I receive the book?</summary><p>Right after your payment is confirmed you get access to a members area where you can download the PDFs. You can read them on your phone or print them.</p></details>
+      <details><summary>Is it a physical book?</summary><p>No. It's a digital PDF product — nothing is shipped.</p></details>
+      <details><summary>Do the recipes include nutrition information?</summary><p>Yes. Every recipe lists time, servings, difficulty, calories per serving and protein, carbs and fat. Values are approximate estimates and can vary with brands and substitutions.</p></details>
+      <details><summary>Are there options for dietary restrictions?</summary><p>The Specials module includes gluten-free, dairy-free, vegan, nut-free, sugar-free and low-FODMAP-friendly recipes. Many other recipes contain nuts, eggs or dairy, so always check the ingredient list.</p></details>
+      <details><summary>What if I'm not happy with it?</summary><p>You're covered by a 7-day refund policy through the checkout platform.</p></details>
+      <details><summary>Is this medical or diet advice?</summary><p>No. This is a recipe collection for general information. If you follow a medical diet or have allergies, check with a professional.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Digital product delivered by download. Nutrition values are approximate. This content is not medical advice.</p>
+  <p>© Fit Sweets. All rights reserved.</p>
+</footer>
+
+<div class="sticky"><a href="#pricing" class="cta js-cta">Get the recipe book</a></div>
+
+<script>
+  /* apply config */
+  (function(){
+    var cur = {USD:"$",EUR:"€",GBP:"£",BRL:"R$"}[CONFIG.CURRENCY] || CONFIG.CURRENCY + " ";
+    document.getElementById("cur").textContent = cur;
+    document.getElementById("price").textContent = CONFIG.PRICE;
+    document.getElementById("bump").textContent = cur + CONFIG.BUMP_PRICE;
+    if (CONFIG.COMPARE_AT_PRICE) document.getElementById("was").textContent = "Regular price " + cur + CONFIG.COMPARE_AT_PRICE;
+    var buy = document.getElementById("buy");
+    if (CONFIG.CHECKOUT_URL) buy.href = CONFIG.CHECKOUT_URL; else console.warn("CONFIG.CHECKOUT_URL is empty — add your Hotmart checkout link.");
+
+    /* ViewContent when pricing section is reached */
+    var seen = false;
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function(es){ es.forEach(function(e){
+        if (e.isIntersecting && !seen){ seen = true; track("ViewContent", {content_name:"Fit Sweets", currency:CONFIG.CURRENCY, value:parseFloat(CONFIG.PRICE)}); }
+      }); }, {threshold:.4}).observe(document.getElementById("pricing"));
+    }
+    /* InitiateCheckout when the real checkout button is clicked */
+    buy.addEventListener("click", function(){
+      track("InitiateCheckout", {content_name:"Fit Sweets", currency:CONFIG.CURRENCY, value:parseFloat(CONFIG.PRICE)});
+    });
+  })();
+</script>
+</body>
+</html>
